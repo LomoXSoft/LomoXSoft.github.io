@@ -140,6 +140,26 @@
       </article>
 
     </div>
+
+    <!-- DOWNLOAD COUNTERS: every public LomoXSoft repo on GitHub, and each game (script at the end; descargas.json as fallback) -->
+    <div class="dl-counters" id="descargas" aria-live="polite">
+      <div class="dl-counter dl-total">
+        <span class="dl-num" id="dlTotal">5887</span>
+        <span class="dl-lab" data-es="Descargas en total" data-en="Total downloads">Descargas en total</span>
+        <span class="dl-sub" data-es="Todos los proyectos de LomoXSoft en GitHub" data-en="Every LomoXSoft project on GitHub">Todos los proyectos de LomoXSoft en GitHub</span>
+      </div>
+      <div class="dl-counter dl-mat">
+        <span class="dl-num" id="dlMat">917</span>
+        <span class="dl-lab">Matritellus</span>
+        <span class="dl-sub" data-es="Windows · Android · Linux" data-en="Windows · Android · Linux">Windows · Android · Linux</span>
+      </div>
+      <div class="dl-counter dl-coco">
+        <span class="dl-num dl-soon" id="dlCoco">—</span>
+        <span class="dl-lab">Coconia</span>
+        <span class="dl-sub" id="dlCocoNote" data-es="Próximamente · Camuñas en mundo abierto" data-en="Coming soon · Camuñas, open world">Próximamente · Camuñas en mundo abierto</span>
+      </div>
+      <p class="dl-foot" data-es="Descargas de los archivos de todas las versiones publicadas en GitHub." data-en="Downloads of the files of every release published on GitHub.">Descargas de los archivos de todas las versiones publicadas en GitHub.</p>
+    </div>
   </div>
 </section>
 
@@ -1339,6 +1359,7 @@
       langToggle.textContent = lang === "es" ? "ES ▸ EN" : "EN ▸ ES";
     }
     renderDatadex();
+    if (window.lomoxDescargasRelabel) window.lomoxDescargasRelabel();
   }
 
   if (langToggle) {
@@ -1566,6 +1587,126 @@
       }).catch(function () {});
     });
   }
+})();
+<script>
+/* ---------- DOWNLOAD COUNTERS ----------
+   The downloads of the files of every release of every public LomoXSoft repository (GitHub's download_count), in all
+   and for each game. Asked to GitHub's API (kept 30 min in localStorage: 60 calls an hour per visitor without a
+   token); when it cannot be asked, descargas.json (sync_descargas.py) stands in. Coconia is a placeholder ("—",
+   "Próximamente") until the LomoXSoft/Coconia repository has a downloaded release: then it counts on its own. */
+(function () {
+  "use strict";
+  var OWNER = "LomoXSoft";
+  var CACHE_KEY = "lomox_descargas_v1";
+  var MAX_AGE = 30 * 60 * 1000;
+  var elTotal = document.getElementById("dlTotal");
+  var elMat = document.getElementById("dlMat");
+  var elCoco = document.getElementById("dlCoco");
+  var noteCoco = document.getElementById("dlCocoNote");
+  if (!elTotal) return;
+  var shown = null;
+  var counted = false;
+
+  function fmt(n) {
+    return Number(n).toLocaleString(document.documentElement.lang === "en" ? "en-US" : "es-ES");
+  }
+
+  function countUp(el, to) {
+    var start = null;
+    var dur = 1100;
+    function step(ts) {
+      if (start === null) start = ts;
+      var k = Math.min(1, (ts - start) / dur);
+      el.textContent = fmt(Math.round(to * (1 - Math.pow(1 - k, 3))));
+      if (k < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+
+  function repoCount(repos, name) {
+    var keys = Object.keys(repos || {});
+    for (var i = 0; i < keys.length; i++) {
+      if (keys[i].toLowerCase() === name.toLowerCase()) return { has: true, n: Number(repos[keys[i]]) || 0 };
+    }
+    return { has: false, n: 0 };
+  }
+
+  function show(d) {
+    if (!d || typeof d.total !== "number") return;
+    shown = d;
+    var mat = repoCount(d.repos, "Matritellus");
+    var coco = repoCount(d.repos, "Coconia");
+    var vals = [[elTotal, d.total], [elMat, mat.n]];
+    if (coco.n > 0) vals.push([elCoco, coco.n]);
+    vals.forEach(function (v) {
+      if (!counted && v[1] > 0) countUp(v[0], v[1]);
+      else v[0].textContent = fmt(v[1]);
+    });
+    counted = true;
+    if (coco.n > 0) {
+      elCoco.classList.remove("dl-soon");
+      if (noteCoco) noteCoco.style.visibility = "hidden";
+    }
+  }
+
+  window.lomoxDescargasRelabel = function () {
+    if (shown) {
+      elTotal.textContent = fmt(shown.total);
+      elMat.textContent = fmt(repoCount(shown.repos, "Matritellus").n);
+      var cn = repoCount(shown.repos, "Coconia").n;
+      if (cn > 0) elCoco.textContent = fmt(cn);
+    }
+  };
+
+  function getJson(url) {
+    return fetch(url, { headers: { Accept: "application/vnd.github+json" } }).then(function (r) {
+      if (!r.ok) throw new Error(url + " " + r.status);
+      return r.json();
+    });
+  }
+
+  function releasesOf(name, page, acc) {
+    return getJson("https://api.github.com/repos/" + OWNER + "/" + name + "/releases?per_page=100&page=" + page).then(function (rels) {
+      rels.forEach(function (rel) {
+        (rel.assets || []).forEach(function (a) { acc += Number(a.download_count) || 0; });
+      });
+      return rels.length === 100 ? releasesOf(name, page + 1, acc) : acc;
+    });
+  }
+
+  function live() {
+    return getJson("https://api.github.com/users/" + OWNER + "/repos?per_page=100&type=owner").then(function (list) {
+      var names = list.filter(function (r) { return !r.fork && !r.private; }).map(function (r) { return r.name; });
+      return Promise.all(names.map(function (n) {
+        return releasesOf(n, 1, 0).then(function (c) { return [n, c]; });
+      }));
+    }).then(function (pairs) {
+      var repos = {};
+      var total = 0;
+      pairs.forEach(function (p) { repos[p[0]] = p[1]; total += p[1]; });
+      return { total: total, repos: repos, updated: new Date().toISOString() };
+    });
+  }
+
+  function cached() {
+    try {
+      var c = JSON.parse(localStorage.getItem(CACHE_KEY) || "null");
+      if (c && c.d && Date.now() - c.t < MAX_AGE) return c.d;
+    } catch (e) {}
+    return null;
+  }
+
+  var c = cached();
+  if (c) {
+    show(c);
+    return;
+  }
+  live().then(function (d) {
+    show(d);
+    try { localStorage.setItem(CACHE_KEY, JSON.stringify({ t: Date.now(), d: d })); } catch (e) {}
+  }).catch(function () {
+    fetch("descargas.json").then(function (r) { return r.ok ? r.json() : null; }).then(show).catch(function () {});
+  });
 })();
 </script>
 </body>
