@@ -1882,3 +1882,72 @@ footer img.foot-logo {
     grid-template-columns: 1fr;
   }
 }
+
+/* ==================== WORLD 2: COCONIA (CAMUÑAS: LIME WHITE, BLUE SKIRTING, RED MASKS) ==================== */
+.spot-card.spot-coco {
+  border-color: #3f7fd9;
+}
+
+.spot-card.spot-coco:hover {
+  border-color: #8fc0ff;
+}
+
+.spot-coco .spot-badge-top,
+.spot-coco .spot-title-row h2 {
+  color: #8fc0ff;
+}
+
+.nav-links a.nav-coco:hover {
+  color: #8fc0ff;
+}
+
+.btn.coco-btn {
+  background: #1f4fa8;
+  color: #fff;
+  border-color: #0b1a3a;
+  box-shadow: 4px 4px 0 #0b1a3a;
+}
+
+.btn.coco-btn:hover {
+  box-shadow: 6px 6px 0 #0b1a3a;
+}
+
+.zocalo-border {
+  height: 18px;
+  background: repeating-linear-gradient(90deg, #1f4fa8 0 44px, #f7f5ef 44px 48px);
+  border-top: 4px solid #0b1a3a;
+}
+
+.world-coconia {
+  --mat-wall: #f7f5ef;
+  --mat-wall2: #e6ecf6;
+  --mat-card: #ffffff;
+  --mat-ink: #1b2540;
+  --mat-mu: #44506e;
+  --mat-terra: #b8202a;
+  --mat-gold: #e8b23a;
+  --mat-indigo: #1f4fa8;
+  --mat-bd: #1b2540;
+  background: var(--mat-wall);
+  color: var(--mat-ink);
+  border-bottom: 6px solid var(--mat-ink);
+  padding: 56px 20px 80px;
+  background-image:
+    radial-gradient(rgba(31, 79, 168, 0.05) 1px, transparent 1px),
+    radial-gradient(rgba(184, 32, 42, 0.04) 1px, transparent 1px);
+  background-size: 28px 28px;
+  background-position: 0 0, 14px 14px;
+}
+
+@media (min-width: 1240px) {
+  .dual-spotlight {
+    grid-template-columns: repeat(3, 1fr);
+    max-width: 1400px;
+  }
+}
+
+@media (min-width: 981px) and (max-width: 1239px) {
+  .dual-spotlight .spot-dm {
+    grid-column: 1 / -1;
+  }
+}

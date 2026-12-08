@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LomoXGames · Estudio Indie de Videojuegos (División de LomoXSoft)</title>
-<meta name="description" content="LomoXGames es la división de videojuegos de LomoXSoft. Descubre Matritellus (mundo abierto 3D sobre Madridejos) y Datamorfos (bullet-heaven 2.5D con 30 criaturas digitales).">
+<meta name="description" content="LomoXGames es la división de videojuegos de LomoXSoft. Descubre Matritellus (mundo abierto 3D sobre Madridejos), Coconia (mundo abierto 3D sobre Camuñas) y Datamorfos (bullet-heaven 2.5D con 30 criaturas digitales).">
 <meta name="theme-color" content="#080a14">
 <meta property="og:type" content="website">
 <meta property="og:title" content="LomoXGames · Matritellus &amp; Datamorfos">
@@ -41,6 +41,7 @@
     <nav class="nav-links" id="mainNav" aria-label="Navegación principal">
       <a href="#juegos" data-es="Juegos" data-en="Games">Juegos</a>
       <a class="nav-mat" href="#matritellus">Matritellus</a>
+      <a class="nav-coco" href="#coconia">Coconia</a>
       <a class="nav-dm" href="#datamorfos">Datamorfos</a>
       <a href="#datadex">Datadex</a>
       <a href="#estudio" data-es="El Estudio" data-en="Studio">El Estudio</a>
@@ -73,6 +74,7 @@
     <div class="hero-actions">
       <button type="button" class="btn alt" id="playIntroBtn" data-es="▶ Intro del Estudio (4 s)" data-en="▶ Studio Intro (4 s)">▶ Intro del Estudio (4 s)</button>
       <a class="btn" href="#matritellus" data-es="🌾 Ver Matritellus" data-en="🌾 Explore Matritellus">🌾 Ver Matritellus</a>
+      <a class="btn coco-btn" href="#coconia" data-es="🎭 Ver Coconia" data-en="🎭 Explore Coconia">🎭 Ver Coconia</a>
       <a class="btn dm-btn" href="#datamorfos" data-es="⚡ Ver Datamorfos" data-en="⚡ Explore Datamorfos">⚡ Ver Datamorfos</a>
     </div>
 
@@ -109,7 +111,37 @@
         </div>
       </article>
 
-      <!-- Card 2: DATAMORFOS -->
+      <!-- Card 2: COCONIA -->
+      <article class="spot-card spot-coco">
+        <div class="spot-media">
+          <span class="spot-badge-top" data-es="MUNDO ABIERTO 3D · CAMUÑAS" data-en="3D OPEN WORLD · CAMUÑAS">MUNDO ABIERTO 3D · CAMUÑAS</span>
+          <span class="spot-version" id="cocoSpotVer">v0.0.3</span>
+          <img class="cover" src="img/coconia/shots/titulo.jpg" alt="Coconia — Camuñas desde el aire">
+          <img class="spot-corner-icon" src="img/coconia/crest.png" alt="Escudo de Coconia">
+        </div>
+        <div class="spot-body">
+          <div class="spot-title-row">
+            <h2>COCONIA</h2>
+            <span class="spot-sub" data-es="«Pecados y Danzantes»" data-en="“Sins and Dancers”">«Pecados y Danzantes»</span>
+          </div>
+          <p data-es="El hermano de Matritellus, en Camuñas (Toledo). Mismo motor, mismos coches y vecinos, otro pueblo: la plaza del Reloj, la iglesia de la Asunción y la Calle Cristo hechas a mano, y cada mañana la fiesta de Pecados y Danzantes recorriendo la plaza."
+             data-en="Matritellus's sibling, set in Camuñas (Toledo, Spain). Same engine, same cars and neighbours, a different town: the clock square, the church of the Asunción and the Calle Cristo built by hand, and every morning the Pecados y Danzantes festival filling the square.">
+            El hermano de Matritellus, en Camuñas (Toledo). Mismo motor, mismos coches y vecinos, otro pueblo: la plaza del Reloj, la iglesia de la Asunción y la Calle Cristo hechas a mano, y cada mañana la fiesta de Pecados y Danzantes recorriendo la plaza.
+          </p>
+          <ul class="spot-tags">
+            <li>Godot 4.7.2</li>
+            <li>Mundo abierto 3D</li>
+            <li>Catastro + IGN</li>
+            <li>Windows · Android · Linux</li>
+          </ul>
+          <div class="spot-actions">
+            <a class="btn coco-btn" href="#coconia" data-es="Ficha y Vídeo ▼" data-en="Details &amp; Video ▼">Ficha y Vídeo ▼</a>
+            <a class="btn alt" href="#coconia-descargas" data-es="Descargas v0.0.3" data-en="Downloads v0.0.3">Descargas v0.0.3</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 3: DATAMORFOS -->
       <article class="spot-card spot-dm">
         <div class="spot-media">
           <span class="spot-badge-top" data-es="BULLET HEAVEN 2.5D · PIXEL ART" data-en="2.5D BULLET HEAVEN · PIXEL ART">BULLET HEAVEN 2.5D · PIXEL ART</span>
@@ -156,7 +188,7 @@
       <div class="dl-counter dl-coco">
         <span class="dl-num dl-soon" id="dlCoco">—</span>
         <span class="dl-lab">Coconia</span>
-        <span class="dl-sub" id="dlCocoNote" data-es="Próximamente · Camuñas en mundo abierto" data-en="Coming soon · Camuñas, open world">Próximamente · Camuñas en mundo abierto</span>
+        <span class="dl-sub" id="dlCocoNote" data-es="Recién salido · Camuñas en mundo abierto" data-en="Just out · Camuñas, open world">Recién salido · Camuñas en mundo abierto</span>
       </div>
       <p class="dl-foot" data-es="Descargas de los archivos de todas las versiones publicadas en GitHub." data-en="Downloads of the files of every release published on GitHub.">Descargas de los archivos de todas las versiones publicadas en GitHub.</p>
     </div>
@@ -498,7 +530,290 @@
   </div>
 </section>
 
-<!-- ==================== WORLD 2: DATAMORFOS ==================== -->
+<!-- ==================== WORLD 2: COCONIA ==================== -->
+<div class="zocalo-border" aria-hidden="true"></div>
+<section id="coconia" class="world-coconia">
+  <div class="mat-container">
+
+    <header class="mat-header">
+      <span class="mat-kicker" data-es="JUEGO 02 · MUNDO ABIERTO COSTUMBRISTA EN 3D" data-en="GAME 02 · 3D SLICE-OF-LIFE OPEN WORLD">JUEGO 02 · MUNDO ABIERTO COSTUMBRISTA EN 3D</span>
+      <div class="mat-crest-row">
+        <img class="mat-crest" src="img/coconia/crest.png" alt="Escudo de Coconia">
+        <img class="mat-title-img" src="img/coconia/title.png" alt="Coconia">
+      </div>
+      <p class="mat-lead" data-es="Camuñas (Toledo), calle a calle: el mismo motor que Matritellus llevado a otro pueblo de La Mancha. La plaza del Reloj, la iglesia de la Asunción y la Calle Cristo hechas a mano a partir de sus fotos, y cada mañana, de nueve y media a una y media, Pecados y Danzantes en la plaza."
+         data-en="Camuñas (Toledo, Spain), street by street: Matritellus's engine taken to another town of La Mancha. The clock square, the church of the Asunción and the Calle Cristo built by hand from photos, and every morning from half past nine to half past one, Pecados y Danzantes in the square.">
+        Camuñas (Toledo), calle a calle: el mismo motor que Matritellus llevado a otro pueblo de La Mancha. La plaza del Reloj, la iglesia de la Asunción y la Calle Cristo hechas a mano a partir de sus fotos, y cada mañana, de nueve y media a una y media, Pecados y Danzantes en la plaza.
+      </p>
+    </header>
+
+    <!-- HERO GRID: VIDEO + OVERVIEW & DOWNLOADS -->
+    <div class="mat-hero-grid">
+      <div>
+        <div class="mat-video-card">
+          <video controls preload="metadata" poster="img/coconia/shots/torre_jhs.jpg">
+            <source src="img/coconia/trailer.mp4" type="video/mp4">
+          </video>
+          <div class="mat-video-caption">
+            <span data-es="🎬 Pecados y Danzantes: reportaje grabado en el juego (con audio)" data-en="🎬 Pecados y Danzantes: a report filmed in the game (with audio)">🎬 Pecados y Danzantes: reportaje grabado en el juego (con audio)</span>
+            <span>Godot 4.7.2 · Ultra</span>
+          </div>
+        </div>
+        <div class="mat-stats-strip">
+          <div class="mat-stat">
+            <strong>40</strong>
+            <span data-es="Casas hechas a mano" data-en="Hand-built houses">Casas hechas a mano</span>
+          </div>
+          <div class="mat-stat">
+            <strong>31</strong>
+            <span data-es="Pecados y Danzantes" data-en="Pecados &amp; Danzantes">Pecados y Danzantes</span>
+          </div>
+          <div class="mat-stat">
+            <strong>9:30–13:30</strong>
+            <span data-es="La fiesta, cada mañana" data-en="The festival, every morning">La fiesta, cada mañana</span>
+          </div>
+          <div class="mat-stat">
+            <strong>ES / EN</strong>
+            <span data-es="Manchego e inglés" data-en="Manchego &amp; English">Manchego e inglés</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="mat-overview-card">
+        <h3 data-es="Empieza al pie del Reloj" data-en="It starts at the foot of the clock tower">Empieza al pie del Reloj</h3>
+        <p data-es="Creas a tu vecino, te apuntas en el padrón y sales a la Plaza Ramón y Cajal, ante la torre del Reloj Municipal. El pueblo entero sale de datos reales (Catastro, IGN, OpenStreetMap), y su primera zona está modelada casa por casa."
+           data-en="Create your neighbour, sign the town roll and step out into the Plaza Ramón y Cajal, before the municipal clock tower. The whole town comes from real data (Cadastre, IGN, OpenStreetMap), and its first zone is modelled house by house.">
+          Creas a tu vecino, te apuntas en el padrón y sales a la Plaza Ramón y Cajal, ante la torre del Reloj Municipal. El pueblo entero sale de datos reales (Catastro, IGN, OpenStreetMap), y su primera zona está modelada casa por casa.
+        </p>
+        <p data-es="Si llegas por la mañana, la plaza está de fiesta: guirnaldas de flores de fachada a fachada, la colgadura del JHS en la torre, los Danzantes tejiendo el cordón, la salva del escopetero y las carreras de los Pecados, con el Pecado Mayor aullando como un lobo. Los vecinos se paran a mirar y comentan; otros pasan de largo."
+           data-en="Come in the morning and the square is in festival: flower garlands from front to front, the JHS standard on the tower, the Danzantes weaving the cord, the gunman's salvo and the Pecados' runs, with the Pecado Mayor howling like a wolf. Neighbours stop to watch and talk; others walk on by.">
+          Si llegas por la mañana, la plaza está de fiesta: guirnaldas de flores de fachada a fachada, la colgadura del JHS en la torre, los Danzantes tejiendo el cordón, la salva del escopetero y las carreras de los Pecados, con el Pecado Mayor aullando como un lobo. Los vecinos se paran a mirar y comentan; otros pasan de largo.
+        </p>
+
+        <div class="mat-dialogue-sample">
+          <span class="dlg-speaker" data-es="Lo que se oye en la plaza" data-en="Overheard in the square">Lo que se oye en la plaza</span>
+          <span data-es="«¡Mia el Pecado Mayor, qué carrera s’a echao!»" data-en="“Look at the Pecado Mayor, what a run he’s had!”">«¡Mia el Pecado Mayor, qué carrera s’a echao!»</span>
+        </div>
+
+        <div id="coconia-descargas" class="mat-dl-box">
+          <div class="mat-dl-head">
+            <strong data-es="INSTALADORES MULTIPLATAFORMA" data-en="CROSS-PLATFORM INSTALLERS">INSTALADORES MULTIPLATAFORMA</strong>
+            <span class="mat-dl-badge">v0.0.3 · 08/12/2026</span>
+          </div>
+          <div class="mat-dl-grid">
+            <a class="dl-item" href="https://github.com/LomoXSoft/Coconia/releases/download/v0.0.3/Coconia-0.0.3-Windows.exe">
+              <span class="dl-os">🪟 Windows</span>
+              <span class="dl-ext">Instalador .exe</span>
+            </a>
+            <a class="dl-item" href="https://github.com/LomoXSoft/Coconia/releases/download/v0.0.3/Coconia-0.0.3-Android.apk">
+              <span class="dl-os">🤖 Android</span>
+              <span class="dl-ext">Paquete .apk</span>
+            </a>
+            <a class="dl-item" href="https://github.com/LomoXSoft/Coconia/releases/download/v0.0.3/Coconia-0.0.3-Linux.tar.gz">
+              <span class="dl-os">🐧 Linux / SteamOS</span>
+              <span class="dl-ext">Nativo .tar.gz</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4 PILLARS -->
+    <h3 class="mat-section-title">
+      <span class="num">01</span>
+      <span data-es="Los 4 pilares de Coconia" data-en="The 4 Pillars of Coconia">Los 4 pilares de Coconia</span>
+    </h3>
+
+    <div class="mat-bento">
+      <article class="mat-pillar">
+        <div class="mat-pillar-top">
+          <span class="mat-pillar-icon">🏛️</span>
+          <h4 data-es="Camuñas levantado con Catastro, IGN y fotos de cada fachada" data-en="Camuñas Built from Cadastre, IGN and a Photo of Every Front">Camuñas levantado con Catastro, IGN y fotos de cada fachada</h4>
+        </div>
+        <p data-es="Calles, alturas del terreno y manzanas salen de datos oficiales. La primera zona, de la iglesia al cruce de la Calle Cristo con la Calle Horno, está hecha a mano: cada casa con su revoco, sus rejas y sus aleros, cotejada con su foto."
+           data-en="Streets, terrain heights and blocks come from official data. The first zone, from the church to where the Calle Cristo meets the Calle Horno, is built by hand: every house with its render, its window bars and its eaves, checked against its photo.">
+          Calles, alturas del terreno y manzanas salen de datos oficiales. La primera zona, de la iglesia al cruce de la Calle Cristo con la Calle Horno, está hecha a mano: cada casa con su revoco, sus rejas y sus aleros, cotejada con su foto.
+        </p>
+        <ul class="mat-chip-list">
+          <li>Iglesia de la Asunción</li>
+          <li>Torre del Reloj</li>
+          <li>Plaza Ramón y Cajal</li>
+          <li>Calle Cristo</li>
+          <li>Calle Tercia pintada</li>
+        </ul>
+      </article>
+
+      <article class="mat-pillar">
+        <div class="mat-pillar-top">
+          <span class="mat-pillar-icon">🎭</span>
+          <h4 data-es="Pecados y Danzantes, cada mañana" data-en="Pecados y Danzantes, Every Morning">Pecados y Danzantes, cada mañana</h4>
+        </div>
+        <p data-es="La fiesta del Corpus de Camuñas, documentada con fotos y textos del pueblo: Danzantes con careta roja, Madama, Tambor y Porra; Pecados con varas de plumeros, el Pecado Mayor con su careta negra de cerdo, la Correa y la Pecadilla; el escopetero y sus salvas."
+           data-en="Camuñas's Corpus festival, researched from the town's own photos and writings: Danzantes in red masks, the Madama, the Drum and the Porra; Pecados with plumed staffs, the Pecado Mayor in his black pig mask, the Correa and the Pecadilla; the gunman and his salvos.">
+          La fiesta del Corpus de Camuñas, documentada con fotos y textos del pueblo: Danzantes con careta roja, Madama, Tambor y Porra; Pecados con varas de plumeros, el Pecado Mayor con su careta negra de cerdo, la Correa y la Pecadilla; el escopetero y sus salvas.
+        </p>
+        <ul class="mat-chip-list">
+          <li>Tejer el cordón</li>
+          <li>Carreras de los Pecados</li>
+          <li>Colgadura del JHS</li>
+          <li>Guirnaldas y estandartes</li>
+          <li>Aullidos de lobo</li>
+        </ul>
+      </article>
+
+      <article class="mat-pillar">
+        <div class="mat-pillar-top">
+          <span class="mat-pillar-icon">🚗</span>
+          <h4 data-es="Todo lo de Matritellus, en otro pueblo" data-en="Everything from Matritellus, in Another Town">Todo lo de Matritellus, en otro pueblo</h4>
+        </div>
+        <p data-es="Nace del mismo motor: los coches, el tráfico, la radio, el creador de personajes, el padrón y los vecinos con horario, cada uno con su cara, su piel y su pelo. Y el modo cooperativo para recorrer Camuñas con los colegas."
+           data-en="Born from the same engine: the cars, the traffic, the radio, the character creator, the town roll and neighbours with daily routines, each with their own face, skin and hair. And co-op mode to roam Camuñas with your mates.">
+          Nace del mismo motor: los coches, el tráfico, la radio, el creador de personajes, el padrón y los vecinos con horario, cada uno con su cara, su piel y su pelo. Y el modo cooperativo para recorrer Camuñas con los colegas.
+        </p>
+        <ul class="mat-chip-list">
+          <li>Creador de personaje</li>
+          <li>Coches y tráfico</li>
+          <li>Emisoras de radio</li>
+          <li>Modo cooperativo</li>
+        </ul>
+      </article>
+
+      <article class="mat-pillar">
+        <div class="mat-pillar-top">
+          <span class="mat-pillar-icon">⚙️</span>
+          <h4 data-es="Godot 4.7.2 en PC, Android y Steam Machine" data-en="Godot 4.7.2 on PC, Android and Steam Machine">Godot 4.7.2 en PC, Android y Steam Machine</h4>
+        </div>
+        <p data-es="El pueblo llega ya preparado en el paquete para que arranque rápido, también en el móvil. Ajustes de calidad hasta Ultra, y teclado, mando o pantalla táctil."
+           data-en="The town ships ready-made in the package so it starts fast, phones included. Quality settings up to Ultra, and keyboard, controller or touch screen.">
+          El pueblo llega ya preparado en el paquete para que arranque rápido, también en el móvil. Ajustes de calidad hasta Ultra, y teclado, mando o pantalla táctil.
+        </p>
+        <ul class="mat-chip-list">
+          <li>Windows · Android · Linux</li>
+          <li>Calidad hasta Ultra</li>
+          <li>Teclado · Mando · Táctil</li>
+        </ul>
+      </article>
+    </div>
+
+    <!-- SCREENSHOT GALLERY -->
+    <h3 class="mat-section-title">
+      <span class="num">02</span>
+      <span data-es="Galería de Camuñas (pulsa para ampliar)" data-en="Camuñas Gallery (click to enlarge)">Galería de Camuñas (pulsa para ampliar)</span>
+    </h3>
+
+    <div class="mat-gallery" id="cocoGallery">
+      <div class="shot-card" data-full="img/coconia/shots/torre_jhs.jpg" data-title="La Torre del Reloj · La torre del Reloj Municipal con la colgadura del JHS, desde el dron.">
+        <div class="shot-thumb"><img src="img/coconia/shots/torre_jhs.jpg" alt="La Torre del Reloj" loading="lazy"></div>
+        <div class="shot-cap">
+          <strong data-es="La Torre del Reloj" data-en="The Clock Tower">La Torre del Reloj</strong>
+          <span data-es="La torre del Reloj Municipal con la colgadura del JHS, desde el dron." data-en="The municipal clock tower hung with the JHS standard, from the drone.">La torre del Reloj Municipal con la colgadura del JHS, desde el dron.</span>
+        </div>
+      </div>
+      <div class="shot-card" data-full="img/coconia/shots/guirnaldas.jpg" data-title="Guirnaldas de fachada a fachada · Las flores de papel colgadas sobre la plaza, como cada Corpus.">
+        <div class="shot-thumb"><img src="img/coconia/shots/guirnaldas.jpg" alt="Guirnaldas de fachada a fachada" loading="lazy"></div>
+        <div class="shot-cap">
+          <strong data-es="Guirnaldas de fachada a fachada" data-en="Garlands from front to front">Guirnaldas de fachada a fachada</strong>
+          <span data-es="Las flores de papel colgadas sobre la plaza, como cada Corpus." data-en="Paper flowers strung over the square, as every Corpus.">Las flores de papel colgadas sobre la plaza, como cada Corpus.</span>
+        </div>
+      </div>
+      <div class="shot-card" data-full="img/coconia/shots/madama.jpg" data-title="La Madama y los Danzantes · La falda de azafrán, las castañuelas y las caretas rojas.">
+        <div class="shot-thumb"><img src="img/coconia/shots/madama.jpg" alt="La Madama y los Danzantes" loading="lazy"></div>
+        <div class="shot-cap">
+          <strong data-es="La Madama y los Danzantes" data-en="The Madama and the Danzantes">La Madama y los Danzantes</strong>
+          <span data-es="La falda de azafrán, las castañuelas y las caretas rojas." data-en="The saffron hooped skirt, the castanets and the red masks.">La falda de azafrán, las castañuelas y las caretas rojas.</span>
+        </div>
+      </div>
+      <div class="shot-card" data-full="img/coconia/shots/salva.jpg" data-title="La salva del escopetero · Los Pecados en semicírculo ante la iglesia, y el disparo al cielo.">
+        <div class="shot-thumb"><img src="img/coconia/shots/salva.jpg" alt="La salva del escopetero" loading="lazy"></div>
+        <div class="shot-cap">
+          <strong data-es="La salva del escopetero" data-en="The gunman's salvo">La salva del escopetero</strong>
+          <span data-es="Los Pecados en semicírculo ante la iglesia, y el disparo al cielo." data-en="The Pecados in a half-circle before the church, and a shot at the sky.">Los Pecados en semicírculo ante la iglesia, y el disparo al cielo.</span>
+        </div>
+      </div>
+      <div class="shot-card" data-full="img/coconia/shots/cordon.jpg" data-title="Tejer el cordón · La danza ante el Reloj, vista desde arriba.">
+        <div class="shot-thumb"><img src="img/coconia/shots/cordon.jpg" alt="Tejer el cordón" loading="lazy"></div>
+        <div class="shot-cap">
+          <strong data-es="Tejer el cordón" data-en="Weaving the cord">Tejer el cordón</strong>
+          <span data-es="La danza ante el Reloj, vista desde arriba." data-en="The dance before the clock tower, seen from above.">La danza ante el Reloj, vista desde arriba.</span>
+        </div>
+      </div>
+      <div class="shot-card" data-full="img/coconia/shots/vecina.jpg" data-title="Los vecinos miran y comentan · Unos se paran a ver la fiesta; otros pasan de largo.">
+        <div class="shot-thumb"><img src="img/coconia/shots/vecina.jpg" alt="Los vecinos miran y comentan" loading="lazy"></div>
+        <div class="shot-cap">
+          <strong data-es="Los vecinos miran y comentan" data-en="Neighbours watch and talk">Los vecinos miran y comentan</strong>
+          <span data-es="Unos se paran a ver la fiesta; otros pasan de largo." data-en="Some stop to watch the festival; others walk on by.">Unos se paran a ver la fiesta; otros pasan de largo.</span>
+        </div>
+      </div>
+      <div class="shot-card" data-full="img/coconia/shots/pecados_iglesia.jpg" data-title="Los Pecados ante la Asunción · Varas con plumeros de colores y la iglesia hecha a mano detrás.">
+        <div class="shot-thumb"><img src="img/coconia/shots/pecados_iglesia.jpg" alt="Los Pecados ante la Asunción" loading="lazy"></div>
+        <div class="shot-cap">
+          <strong data-es="Los Pecados ante la Asunción" data-en="The Pecados before the Asunción">Los Pecados ante la Asunción</strong>
+          <span data-es="Varas con plumeros de colores y la iglesia hecha a mano detrás." data-en="Staffs with coloured plumes and the hand-built church behind.">Varas con plumeros de colores y la iglesia hecha a mano detrás.</span>
+        </div>
+      </div>
+      <div class="shot-card" data-full="img/coconia/shots/pecado_mayor.jpg" data-title="El Pecado Mayor · Careta negra de cerdo, faja azul y un aullido de lobo antes de correr.">
+        <div class="shot-thumb"><img src="img/coconia/shots/pecado_mayor.jpg" alt="El Pecado Mayor" loading="lazy"></div>
+        <div class="shot-cap">
+          <strong data-es="El Pecado Mayor" data-en="The Pecado Mayor">El Pecado Mayor</strong>
+          <span data-es="Careta negra de cerdo, faja azul y un aullido de lobo antes de correr." data-en="Black pig mask, blue sash and a wolf howl before he runs.">Careta negra de cerdo, faja azul y un aullido de lobo antes de correr.</span>
+        </div>
+      </div>
+      <div class="shot-card" data-full="img/coconia/shots/careta.jpg" data-title="La careta fuera · Arrodillado tras la carrera, con la cara al aire.">
+        <div class="shot-thumb"><img src="img/coconia/shots/careta.jpg" alt="La careta fuera" loading="lazy"></div>
+        <div class="shot-cap">
+          <strong data-es="La careta fuera" data-en="The mask off">La careta fuera</strong>
+          <span data-es="Arrodillado tras la carrera, con la cara al aire." data-en="Kneeling after his run, face bare.">Arrodillado tras la carrera, con la cara al aire.</span>
+        </div>
+      </div>
+      <div class="shot-card" data-full="img/coconia/shots/escopetero.jpg" data-title="El escopetero recarga · Camisa blanca, chaleco negro y la canana de cuero.">
+        <div class="shot-thumb"><img src="img/coconia/shots/escopetero.jpg" alt="El escopetero recarga" loading="lazy"></div>
+        <div class="shot-cap">
+          <strong data-es="El escopetero recarga" data-en="The gunman reloads">El escopetero recarga</strong>
+          <span data-es="Camisa blanca, chaleco negro y la canana de cuero." data-en="White shirt, black waistcoat and the leather cartridge pouch.">Camisa blanca, chaleco negro y la canana de cuero.</span>
+        </div>
+      </div>
+      <div class="shot-card" data-full="img/coconia/shots/correa.jpg" data-title="La Correa cierra la carrera · Careta roja con cuernos, la última en correr la plaza.">
+        <div class="shot-thumb"><img src="img/coconia/shots/correa.jpg" alt="La Correa cierra la carrera" loading="lazy"></div>
+        <div class="shot-cap">
+          <strong data-es="La Correa cierra la carrera" data-en="The Correa runs last">La Correa cierra la carrera</strong>
+          <span data-es="Careta roja con cuernos, la última en correr la plaza." data-en="Red horned mask, the last to run the square.">Careta roja con cuernos, la última en correr la plaza.</span>
+        </div>
+      </div>
+      <div class="shot-card" data-full="img/coconia/shots/iglesia.jpg" data-title="La plaza desde el aire · La iglesia, la plaza Ramón y Cajal y la fiesta abajo.">
+        <div class="shot-thumb"><img src="img/coconia/shots/iglesia.jpg" alt="La plaza desde el aire" loading="lazy"></div>
+        <div class="shot-cap">
+          <strong data-es="La plaza desde el aire" data-en="The square from the air">La plaza desde el aire</strong>
+          <span data-es="La iglesia, la plaza Ramón y Cajal y la fiesta abajo." data-en="The church, the Plaza Ramón y Cajal and the festival below.">La iglesia, la plaza Ramón y Cajal y la fiesta abajo.</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- VERSION HISTORY -->
+    <details class="mat-changelog">
+      <summary>
+        <span data-es="📜 Diario de desarrollo y versiones publicadas (v0.0.1 → v0.0.3)" data-en="📜 Development Log &amp; Published Releases (v0.0.1 → v0.0.3)">📜 Diario de desarrollo y versiones publicadas (v0.0.1 → v0.0.3)</span>
+        <span data-es="Desplegar ▼" data-en="Expand ▼">Desplegar ▼</span>
+      </summary>
+      <div class="mat-changelog-body">
+        <div class="ver-row">
+          <div class="ver-head"><span class="ver-tag">v0.0.3</span><span class="ver-date">08/12/2026</span></div>
+          <p>La primera zona hecha a mano: la iglesia de la Asunción, la torre del Reloj, la Plaza Ramón y Cajal y las 40 casas de la Calle Cristo; la partida empieza al pie del Reloj; calles empedradas, la Calle Tercia pintada y la Calle Cristo de un solo sentido; la fiesta de Pecados y Danzantes cada mañana, con guirnaldas, estandartes, escopetero, carreras, aullidos de lobo y vecinos mirando; vecinos y figurantes con caras, pieles y pelo variados.</p>
+        </div>
+        <div class="ver-row">
+          <div class="ver-head"><span class="ver-tag">v0.0.2</span><span class="ver-date">07/12/2026</span></div>
+          <p>Arreglos de la primera prueba en un móvil de verdad (tejados, horizonte y padrón) y Coconia firmado con su propia clave.</p>
+        </div>
+        <div class="ver-row">
+          <div class="ver-head"><span class="ver-tag">v0.0.1</span><span class="ver-date">07/12/2026</span></div>
+          <p>Primera versión: Camuñas levantado desde el Catastro, el IGN y OpenStreetMap, con instaladores para Windows, Android y Linux.</p>
+        </div>
+      </div>
+    </details>
+
+  </div>
+</section>
+
+<!-- ==================== WORLD 3: DATAMORFOS ==================== -->
 <section id="datamorfos" class="world-datamorfos">
   <canvas id="dm-bg-canvas" aria-hidden="true"></canvas>
 
@@ -507,7 +822,7 @@
       <div class="dm-pills-stack">
         <div class="subsidiary-pill">
           <span>⚡</span>
-          <span data-es="JUEGO 02 · BULLET HEAVEN 2.5D CON CRIATURAS EVOLUTIVAS · v0.4.6c" data-en="GAME 02 · 2.5D BULLET HEAVEN WITH EVOLVING CREATURES · v0.4.6c">JUEGO 02 · BULLET HEAVEN 2.5D CON CRIATURAS EVOLUTIVAS · v0.4.6c</span>
+          <span data-es="JUEGO 03 · BULLET HEAVEN 2.5D CON CRIATURAS EVOLUTIVAS · v0.4.6c" data-en="GAME 03 · 2.5D BULLET HEAVEN WITH EVOLVING CREATURES · v0.4.6c">JUEGO 03 · BULLET HEAVEN 2.5D CON CRIATURAS EVOLUTIVAS · v0.4.6c</span>
         </div>
         <span class="dm-platform-pill" data-es="RUMBO A STEAM · WINDOWS / LINUX / ANDROID" data-en="COMING TO STEAM · WINDOWS / LINUX / ANDROID">RUMBO A STEAM · WINDOWS / LINUX / ANDROID</span>
       </div>
@@ -774,7 +1089,7 @@
       <div class="dm-team-list">
         <div class="dm-team-member">
           <span data-es="DIRECCIÓN Y DISEÑO" data-en="DIRECTION &amp; DESIGN">DIRECCIÓN Y DISEÑO</span>
-          <strong>María Jesús Íñigo Fernández</strong>
+          <strong>María Jesús Íñigo Fernández · LomoXGames</strong>
         </div>
         <div class="dm-team-member">
           <span data-es="ARTE PIXEL" data-en="PIXEL ART">ARTE PIXEL</span>
