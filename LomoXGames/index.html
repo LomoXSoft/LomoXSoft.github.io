@@ -16,7 +16,7 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="../img/favicon-32.png">
 <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
-<link rel="stylesheet" href="estilo.css?v=20261228">
+<link rel="stylesheet" href="estilo.css?v=20261228b">
 </head>
 <body>
 <div class="scan" aria-hidden="true"></div>
@@ -243,10 +243,6 @@
             <a class="dl-item" id="matDlWin" href="https://github.com/LomoXSoft/Matritellus/releases/download/v0.0.21/Matritellus-0.0.21-Windows.exe">
               <span class="dl-os">🪟 Windows</span>
               <span class="dl-ext">Instalador .exe</span>
-            </a>
-            <a class="dl-item" id="matDlApk" href="https://github.com/LomoXSoft/Matritellus/releases/download/v0.0.21/Matritellus-0.0.21-Android.apk">
-              <span class="dl-os">🤖 Android</span>
-              <span class="dl-ext">Paquete .apk</span>
             </a>
             <a class="dl-item" id="matDlLin" href="https://github.com/LomoXSoft/Matritellus/releases/download/v0.0.21/Matritellus-0.0.21-Linux.tar.gz">
               <span class="dl-os">🐧 Linux / SteamOS</span>
@@ -1515,7 +1511,6 @@
 
       var baseDl = "https://github.com/LomoXSoft/Matritellus/releases/download/" + vTag + "/Matritellus-" + verClean;
       var winUrl = (data.assets && data.assets.windows) || (baseDl + "-Windows.exe");
-      var apkUrl = (data.assets && data.assets.android) || (baseDl + "-Android.apk");
       var linUrl = (data.assets && data.assets.linux) || (baseDl + "-Linux.tar.gz");
 
       if (Array.isArray(data.assets)) {
@@ -1524,16 +1519,13 @@
           var u = a && a.browser_download_url;
           if (!u) return;
           if (n.endsWith(".exe")) winUrl = u;
-          else if (n.endsWith(".apk")) apkUrl = u;
           else if (n.endsWith(".tar.gz")) linUrl = u;
         });
       }
 
       var dlWin = document.getElementById("matDlWin");
-      var dlApk = document.getElementById("matDlApk");
       var dlLin = document.getElementById("matDlLin");
       if (dlWin) dlWin.href = winUrl;
-      if (dlApk) dlApk.href = apkUrl;
       if (dlLin) dlLin.href = linUrl;
 
       var clSummary = document.getElementById("matChangelogSummary");

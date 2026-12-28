@@ -851,7 +851,7 @@ img {
 
 .mat-dl-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 10px;
 }
 
@@ -869,7 +869,7 @@ img {
   transition: transform 0.08s;
 }
 
-/* Google Play: a row of its own over the other three */
+/* Google Play: a row of its own over the other two */
 .dl-play {
   grid-column: 1 / -1;
   background: var(--mat-gold);
