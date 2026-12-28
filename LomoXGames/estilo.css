@@ -869,6 +869,12 @@ img {
   transition: transform 0.08s;
 }
 
+/* Google Play: a row of its own over the other three */
+.dl-play {
+  grid-column: 1 / -1;
+  background: var(--mat-gold);
+}
+
 .dl-item:hover {
   transform: translate(-2px, -2px);
   box-shadow: 5px 5px 0 var(--mat-ink);
