@@ -3,8 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LomoXSoft · Software libre y juegos indie</title>
-<meta name="description" content="Portfolio de LomoXSoft: software libre para Windows y juegos indie de LomoXGames.">
+<title>LomoXSoft · Videojuegos, recompilaciones para PC y software libre</title>
+<meta name="description" content="Recompilaciones para PC de Biker Mice from Mars (SNES), Afro Samurai y Zoids Assault (Xbox 360). Software libre de LomoXSoft y juegos indie de LomoXGames.">
+<link rel="canonical" href="https://lomoxsoft.github.io/">
+<link rel="alternate" hreflang="es" href="https://lomoxsoft.github.io/">
+<link rel="alternate" hreflang="en" href="https://lomoxsoft.github.io/en/">
+<link rel="alternate" hreflang="x-default" href="https://lomoxsoft.github.io/">
 <meta name="theme-color" content="#0e1020">
 <script type="application/ld+json">
 {
@@ -17,16 +21,17 @@
 </script>
 <meta property="og:site_name" content="LomoXSoft">
 <meta property="og:type" content="website">
-<meta property="og:title" content="LomoXSoft">
-<meta property="og:description" content="Software libre para todos. Y algún que otro píxel.">
+<meta property="og:title" content="LomoXSoft · Videojuegos, recompilaciones para PC y software libre">
+<meta property="og:description" content="Recompilaciones para PC de Biker Mice from Mars (SNES), Afro Samurai y Zoids Assault (Xbox 360). Software libre de LomoXSoft y juegos indie de LomoXGames.">
 <meta property="og:url" content="https://lomoxsoft.github.io/">
 <meta property="og:image" content="https://lomoxsoft.github.io/img/og.png">
 <meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="img/favicon-32.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="estilo.css?v=20270101">
 </head>
 <body>
 <div class="scan" aria-hidden="true"></div>
@@ -34,7 +39,15 @@
 <header class="hero">
   <nav class="top">
     <a class="marca" href="#"><img src="img/favicon-32.png" alt="" width="24" height="24">LomoXSoft</a>
-    <div class="enlaces"><a href="#proyectos">Proyectos</a><a href="LomoXGames/" style="color:var(--ac2)">LomoXGames 🎮</a><a href="#sobre-mi">Sobre mí</a><a href="https://github.com/LomoXSoft">GitHub</a></div>
+    <div class="enlaces">
+      <a href="#videojuegos">Videojuegos</a>
+      <a href="#recompilaciones">Recomps</a>
+      <a href="#software">Software</a>
+      <a href="LomoXGames/" style="color:var(--ac2)">LomoXGames 🎮</a>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="https://github.com/LomoXSoft">GitHub</a>
+    </div>
+    <a class="idioma" href="en/" lang="en" hreflang="en" aria-label="English">EN</a>
   </nav>
   <div class="hero-in">
     <div class="avatar"><div class="idle" role="img" aria-label="Lomorsin, la mascota pixel art de LomoXSoft"></div></div>
@@ -42,21 +55,21 @@
       <p class="pre">&gt; hola, mundo_</p>
       <h1>LomoX<span>Soft</span></h1>
       <p class="lema">Software libre para todos.<br>Y algún que otro píxel.</p>
-      <div class="cta"><a class="btn" href="#proyectos">Ver proyectos ▼</a><a class="btn" href="LomoXGames/" style="background:#7ee0ff">🎮 Ir a LomoXGames</a><a class="btn alt" href="https://github.com/LomoXSoft">GitHub ↗</a></div>
+      <div class="cta"><a class="btn" href="#proyectos">Ver proyectos ▼</a><a class="btn" href="LomoXGames/" style="background:#7ee0ff">🎮 Ir a LomoXGames</a><a class="btn alt" href="https://github.com/LomoXSoft">GitHub →</a></div>
     </div>
   </div>
 </header>
 
-<main>
-<section id="proyectos">
-  <h2><span>01</span> Proyectos y Videojuegos</h2>
+<main id="proyectos">
+<section id="videojuegos">
+  <h2><span>01</span> Videojuegos</h2>
 
   <div class="lxg-banner">
     <div class="lxg-banner-left">
       <a href="LomoXGames/"><img src="img/lomo_games.png" alt="LomoXGames"></a>
       <div>
         <span class="lxg-banner-tag">SUBSIDIARIA DE VIDEOJUEGOS · LOMOXGAMES</span>
-        <p>Descubre el portal oficial de <strong>LomoXGames</strong> con tráiler, galería, Datadex interactiva de 30 criaturas y descargas de <strong>Matritellus</strong> y <strong>Datamorfos</strong>.</p>
+        <p>En <strong>LomoXGames</strong> puedes ver el tráiler y descargar <strong>Matritellus</strong>, explorar las galerías y conocer las 30 criaturas de <strong>Datamorfos</strong> en la Datadex interactiva.</p>
       </div>
     </div>
     <a class="btn" href="LomoXGames/">Entrar en LomoXGames ▶</a>
@@ -84,6 +97,86 @@
       </div>
     </article>
 
+  </div>
+</section>
+
+<section id="recompilaciones">
+  <h2><span>02</span> Recompilaciones</h2>
+  <p>Las tres recompilaciones estáticas están disponibles en GitHub y RecompLauncher. Cada juego se compila en tu PC con la ROM de tu cartucho de Super Nintendo (SNES) o una copia de tu disco de Xbox 360.</p>
+
+  <div class="rejilla">
+
+    <article id="bikermicerecomp" class="tarjeta" style="--c:#7ee0ff">
+      <div class="foto codigo">
+        <div class="cab"><strong>SNES</strong><span class="estado ok">Publicado</span></div>
+        <pre aria-hidden="true"><span class="k">65816</span>  ROM del cartucho
+<span class="k">    ↓</span>
+<span class="k">C    </span>  recompilación
+<span class="k">    ↓</span>
+<span class="k">PC   </span>  ▶ SDL2_</pre>
+      </div>
+      <div class="cuerpo">
+        <h3>Biker Mice from Mars</h3>
+        <p>BikerMiceRecomp traduce el código 65816 a C. Admite formato panorámico incluso a pantalla partida, rebobinado y partidas en línea para dos jugadores con rollback. La cámara 3D trasera es experimental.</p>
+        <ul class="tags"><li>C</li><li>SDL2</li><li>Windows x64</li><li>Linux (compilación manual)</li><li>ROM de Europa o EE. UU.</li></ul>
+        <div class="botones">
+          <a class="btn" href="https://github.com/LomoXSoft/BikerMiceRecomp/releases" aria-label="Versiones de BikerMiceRecomp">Versiones</a>
+          <a class="btn alt" href="https://github.com/LomoXSoft/BikerMiceRecomp" aria-label="GitHub de BikerMiceRecomp">GitHub</a>
+          <a class="btn alt" href="https://recomplauncher.com/game/bikermicerecomp" aria-label="RecompLauncher para BikerMiceRecomp">RecompLauncher</a>
+        </div>
+      </div>
+    </article>
+
+    <article id="afrosamurairecomp" class="tarjeta" style="--c:#ff6b9a">
+      <div class="foto codigo">
+        <div class="cab"><strong>Xbox 360</strong><span class="estado ok">Publicado</span></div>
+        <pre aria-hidden="true"><span class="k">PPC</span>  lwz  r3,0x10(r1)
+<span class="k">  ↓</span>
+<span class="k">C++</span>  r3 = load32(r1+0x10);
+<span class="k">  ↓</span>
+<span class="k">x64</span>  ▶ PC moderno_</pre>
+      </div>
+      <div class="cuerpo">
+        <h3>Afro Samurai</h3>
+        <p>AfroSamuraiRecomp traduce el código PowerPC a C++ con ReXGlue. Puedes activar los 60 FPS incluso en las cinemáticas. Admite resolución interna de hasta 4K, pantallas ultrapanorámicas y controles con mando o con teclado y ratón.</p>
+        <ul class="tags"><li>C++</li><li>ReXGlue</li><li>Windows x64</li><li>Linux y Steam Deck vía Proton</li><li>Disco de Europa o EE. UU.</li></ul>
+        <div class="botones">
+          <a class="btn" href="https://github.com/LomoXSoft/AfroSamuraiRecomp/releases" aria-label="Versiones de AfroSamuraiRecomp">Versiones</a>
+          <a class="btn alt" href="https://github.com/LomoXSoft/AfroSamuraiRecomp" aria-label="GitHub de AfroSamuraiRecomp">GitHub</a>
+          <a class="btn alt" href="https://recomplauncher.com/game/afrosamurairecomp" aria-label="RecompLauncher para AfroSamuraiRecomp">RecompLauncher</a>
+        </div>
+      </div>
+    </article>
+
+    <article id="zoidsassaultrecomp" class="tarjeta" style="--c:#ffb347">
+      <div class="foto codigo">
+        <div class="cab"><strong>Xbox 360</strong><span class="estado ok">Publicado</span></div>
+        <pre aria-hidden="true"><span class="k">PPC</span>  default.xex
+<span class="k">  ↓</span>
+<span class="k">C++</span>  ReXGlue
+<span class="k">  ↓</span>
+<span class="k">x64</span>  ▶ Direct3D 12_</pre>
+      </div>
+      <div class="cuerpo">
+        <h3>Zoids Assault</h3>
+        <p>ZoidsAssaultRecomp mantiene los 30 FPS originales con resolución interna de hasta 4K. Permite guardar y cargar partidas. RecompLauncher registra los ocho logros de Xbox 360. Se ha probado la primera misión completa.</p>
+        <ul class="tags"><li>C++</li><li>ReXGlue</li><li>Direct3D 12</li><li>Windows x64</li><li>Disco de EE. UU.</li></ul>
+        <div class="botones">
+          <a class="btn" href="https://github.com/LomoXSoft/ZoidsAssaultRecomp/releases" aria-label="Versiones de ZoidsAssaultRecomp">Versiones</a>
+          <a class="btn alt" href="https://github.com/LomoXSoft/ZoidsAssaultRecomp" aria-label="GitHub de ZoidsAssaultRecomp">GitHub</a>
+          <a class="btn alt" href="https://recomplauncher.com/game/zoidsassaultrecomp" aria-label="RecompLauncher para ZoidsAssaultRecomp">RecompLauncher</a>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<section id="software">
+  <h2><span>03</span> Software libre</h2>
+
+  <div class="rejilla">
+
     <article class="tarjeta" style="--c:#4fd1a5">
       <a class="foto" href="https://github.com/LomoXSoft/ContFactu"><img src="img/contfactu.png" alt="Captura de ContFactu con datos de ejemplo" loading="lazy"></a>
       <div class="cuerpo">
@@ -104,31 +197,17 @@
       </div>
     </article>
 
-    <article class="tarjeta" style="--c:#ff6b9a">
-      <div class="foto codigo" aria-hidden="true"><pre><span class="k">PPC</span>  lwz  r3,0x10(r1)
-<span class="k">  ↓</span>
-<span class="k">C++</span>  r3 = load32(r1+0x10);
-<span class="k">  ↓</span>
-<span class="k">x64</span>  ▶ PC moderno_</pre></div>
-      <div class="cuerpo">
-        <div class="cab"><h3>Recompilaciones estáticas</h3><span class="estado pre">2 en curso</span></div>
-        <p>Serie de proyectos de recompilación estática y preservación: llevar juegos de Xbox 360 a PC moderno, de forma nativa (AfroSamuraiRecomp, ZoidsAssaultRecomp).</p>
-        <ul class="tags"><li>C++</li><li>ReXGlue</li><li>Xbox 360</li><li>GPL v3</li></ul>
-        <div class="botones"><a class="btn" href="https://github.com/LomoXSoft?tab=repositories&amp;q=Recomp">Ver mis recomps</a></div>
-      </div>
-    </article>
-
   </div>
 </section>
 
 <section id="sobre-mi" class="dos">
   <div>
-    <h2><span>02</span> Sobre mí</h2>
+    <h2><span>04</span> Sobre mí</h2>
     <p>Apasionado de la informática, la telefonía y las comunicaciones. Desarrollo software libre en mi tiempo libre.</p>
-    <p>Todo lo que publico como LomoXSoft es gratuito y de código abierto: puedes usarlo, estudiarlo y mejorarlo.</p>
+    <p>Todo lo que publico como LomoXSoft es gratuito y de código abierto. Puedes usarlo, estudiarlo y mejorarlo.</p>
   </div>
   <div id="apoyar" class="apoyar">
-    <h2><span>03</span> Apoyar</h2>
+    <h2><span>05</span> Apóyame</h2>
     <p>Si algo de esto te resulta útil y te apetece invitarme a un café, puedes hacerlo en Ko-fi.</p>
     <a class="btn alt" href="https://ko-fi.com/lomoxsoft">☕ Ko-fi</a>
   </div>
@@ -137,63 +216,9 @@
 
 <footer>
   <img src="img/favicon-32.png" alt="" width="32" height="32">
-  <p>© 2026 LomoXSoft · Código de la web bajo <a href="LICENSE">GPL-3.0</a> · Fuentes Pixelify Sans y Press Start 2P (SIL OFL 1.1)</p>
+  <p>© 2026–2027 LomoXSoft · Código de la web bajo <a href="LICENSE">GPL-3.0</a> · Fuentes Pixelify Sans y Press Start 2P (SIL OFL 1.1)</p>
   <p><a href="https://github.com/LomoXSoft">github.com/LomoXSoft</a></p>
 </footer>
-<script>
-(function () {
-  if (typeof fetch !== "function") return;
-
-  var badges = document.querySelectorAll("[data-release-repo]");
-  var timeoutMs = 8000;
-
-  function versionLabel(tag) {
-    if (typeof tag !== "string") return "";
-    var name = tag.trim();
-    if (!name) return "";
-    return /^v/i.test(name) ? name : "v" + name;
-  }
-
-  function load(badge) {
-    var repo = badge.getAttribute("data-release-repo") || "";
-    var parts = repo.split("/");
-    if (parts.length !== 2 || !parts[0] || !parts[1]) return;
-
-    var url = "https://api.github.com/repos/"
-      + encodeURIComponent(parts[0]) + "/"
-      + encodeURIComponent(parts[1]) + "/releases/latest";
-    var controller = typeof AbortController === "function" ? new AbortController() : null;
-    var timer = controller ? setTimeout(function () { controller.abort(); }, timeoutMs) : 0;
-
-    try {
-      fetch(url, {
-        headers: { Accept: "application/vnd.github+json" },
-        signal: controller ? controller.signal : undefined
-      }).then(function (response) {
-        if (!response.ok) throw new Error("release unavailable");
-        return response.json();
-      }).then(function (release) {
-        var label = versionLabel(release && release.tag_name);
-        if (label) badge.textContent = label;
-      }).catch(function () {
-        var fallbackJson = badge.getAttribute("data-release-json");
-        if (!fallbackJson) return;
-        fetch(fallbackJson).then(function (r) {
-          return r.ok ? r.json() : null;
-        }).then(function (d) {
-          var lbl = versionLabel(d && (d.tag_name || d.version));
-          if (lbl) badge.textContent = lbl;
-        }).catch(function () {});
-      }).then(function () {
-        if (timer) clearTimeout(timer);
-      });
-    } catch (e) {
-      if (timer) clearTimeout(timer);
-    }
-  }
-
-  for (var i = 0; i < badges.length; i++) load(badges[i]);
-})();
-</script>
+<script src="portada.js"></script>
 </body>
 </html>
